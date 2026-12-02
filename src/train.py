@@ -25,7 +25,7 @@ from mlflow.tracking import MlflowClient
 import warnings
 warnings.filterwarnings("ignore", category=FutureWarning)
 from lightgbm import LGBMClassifier
-from sklearn.model_selection import StratifiedKFold
+from sklearn.model_selection import StratifiedKFold;
 from sklearn.metrics import roc_auc_score, f1_score, classification_report
 
 
